@@ -1,0 +1,175 @@
+CaseNode #title {
+    background-color: rgb(130, 50, 0);
+
+}
+
+CaseNode #contents #top {
+    flex-direction: column;
+    align-self: stretch;
+}
+
+CaseNode #contents {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    align-self: flex-start;
+    flex-wrap: no-wrap;
+    justify-content: space-between;
+    width: auto;
+}
+
+
+CaseNode #labelContainer {
+    flex-direction: row-reverse;
+    height: 45;
+    align-items: center;
+    align-self: flex-start;
+    flex-wrap: no-wrap;
+    justify-content: space-between;
+}
+
+CaseNode #output {
+    flex-direction: row;
+    align-items: center;
+    align-self: stretch;
+
+    justify-content: center
+}
+
+#endNodeLine {
+    height: 10px;
+    background-color: rgba(200, 0, 0, 1);
+    align-self: stretch;
+    display: flex;
+    border-bottom-right-radius: 6px;
+    border-bottom-left-radius: 6px;
+
+}
+
+CaseNode #caseContainer {
+    width: 80;
+    border-right-color: rgba(0.5, 0.5, 0.5, 1);
+    border-right-width: 2;
+}
+
+CaseNode #caseName {
+    -unity-text-align: middle-center;
+}
+
+
+#unity-text-input {
+    font-size: 20px;
+    width: 300px;
+    white-space: normal;
+    -unity-text-align: middle-center
+
+}
+
+
+#SpeakerLabel {
+    margin: 0px 0px 0px 0px;
+    padding-left: 0;
+    padding-right: 0;
+    font-size: 18;
+    height: 90%;
+}
+
+#tagContainer {
+    background-color: #f9ff17;
+    align-self: auto;
+    height: 10%;
+    width: 100%;
+}
+
+#contents {
+    align-items: stretch;
+    flex-direction: column-reverse;
+    width: 200;
+}
+
+
+StatementNode #output {
+    justify-content: center;
+    flex-direction: row;
+    align-self: stretch;
+}
+
+#contents #top {
+    flex-direction: column-reverse;
+    align-items: auto;
+}
+
+StatementNode.outputRed {
+    background-color: rgba(200, 0, 0, 1);
+}
+
+#outputUnRed {
+    background-color: rgba(200, 0, 0, 0);
+}
+
+
+#title {
+    background-color: #456485;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+#node-border {
+    height: 50px;
+    width: 150px;
+    align-items: auto;
+    align-self: auto;
+}
+
+#node-content {
+    background-color: #3D3D3D;
+    width: 100%;
+    height: auto;
+    min-height: 50px;
+    flex-direction: row;
+}
+
+#rContent {
+    width: 50%;
+}
+
+#lContent {
+    width: 50%;
+}
+
+TextField {
+    align-self: stretch;
+}
+
+StatementNode.node {
+    align-items: auto;
+}
+
+ChoiceNode #contents #top {
+    flex-direction: column-reverse;
+}
+
+ChoiceNode #contents #top #output {
+    flex-direction: row-reverse;
+}
+
+ChoiceNode #ports-choicenode {
+    padding-left: 90px;
+    width: 300px;
+    background-color: rgb(65, 65, 65);
+    align-self: center;
+    flex-direction: row;
+}
+
+DropdownField {
+    height: 30px;
+    width: 100%;
+}
+
+DropdownField .unity-text-element {
+    font-size: 20;
+}
+

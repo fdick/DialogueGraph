@@ -1,0 +1,143 @@
+GridBackground {
+    --grid-background-color: #282828;
+    /*--line-color: rgba(193, 196,192,1);
+    --thick-line-color: rgba(193,196,192,1);*/
+    --spacing: 10;
+}
+
+
+#SaveLoadContainer {
+    background-color: rgba(150, 150, 150, 1);
+    flex-direction: column-reverse;
+
+
+}
+
+#ComplileToXmlContainer {
+    background-color: rgba(50, 55, 55, 1);
+    flex-direction: column;
+}
+
+Blackboard #contentContainer #MainTextField {
+    flex-direction: column;
+
+}
+
+TabbedView {
+    width: 300;
+}
+
+TabButton {
+    height: 30;
+    width: 50%;
+    flex-direction: column-reverse;
+    background-color: rgba(70, 70, 70, 1);
+
+}
+
+VisualElement .unity-tab-button__content {
+    height: 100%;
+    justify-content: center;
+}
+
+VisualElement .unity-tabbed-view__content-container {
+    flex-grow: 1;
+    padding-left: 0;
+    padding-top: 0;
+}
+
+VisualElement .unity-tab-view {
+    width: 300px;
+    height: 100%;
+}
+
+#TabContent {
+    width: 300px;
+    
+    background-color: rgba(50, 50, 50, 1);
+
+    flex-direction: column;
+    white-space: nowrap;
+    border-top-width: 2%;
+    border-bottom-width: 2%;
+    align-self: stretch;
+}
+
+
+#tab-scroll {
+    width: 100%;
+    height: 100%;
+}
+
+#CustomLabel {
+    margin: 2px 4px 2px 4px;
+}
+
+
+#Separator {
+    flex-direction: column;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100%;
+
+
+}
+
+#SepLabel {
+    -unity-text-align: middle-center;
+    color: rgba(140, 140, 140, 1);
+}
+
+#SepLine {
+    height: 2px;
+    background-color: rgba(90, 90, 90, 1);
+    margin-top: 5px;
+
+}
+
+#Block {
+    /*min-width: 300;*/
+    width: 100%;
+
+    height: auto;
+}
+
+#SpeakersLabel {
+    color: rgba(170, 170, 170, 1);
+}
+
+#SpeakersList {
+    background-color: rgba(40, 40, 40, 1);
+}
+
+#AddSpeakerBtn {
+    width: 100;
+    align-self: flex-end;
+}
+
+#unity-content-viewport {
+    /*height: 120;*/
+    /*background-color: rgba(50, 50, 50, 1);*/
+}
+
+DropdownField {
+    width: 100%;
+}
+
+#case-case {
+    align-self: stretch;
+    margin-top: 10;
+    margin-bottom: 10;
+}
+
+TextField {
+    white-space: normal;
+    align-self: stretch;
+}
+
+#case-top-container {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+
